@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+private-uploads/
+apps/api/private-uploads/
+coverage/
+*.log
+*.tsbuildinfo
+
+.test-postgres-data/
+*.backup
+
+# Local UI acceptance screenshots
+artifacts/
+
+*.backup

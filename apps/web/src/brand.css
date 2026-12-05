@@ -1,0 +1,8 @@
+.brand-logo{overflow:hidden!important;background:#fff!important;border:1px solid #e4eddc;box-shadow:0 5px 14px #174b3e18!important}
+.brand-logo img{width:72px;height:72px;max-width:none;object-fit:cover;object-position:center 29%;transform:scale(1.35)}
+.shop-brand-icon{overflow:hidden;background:#fff;border:1px solid #e4eddc;box-shadow:0 4px 12px #174b3e14}
+.shop-brand-icon img{width:72px;height:72px;max-width:none;object-fit:cover;object-position:center 29%;transform:scale(1.35)}
+.hero-mark{border-color:#ffffff32;padding:8px}
+.hero-mark img{width:min(190px,100%);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;background:#fff}
+.nav-item.selected{background:#edf5e8}
+.nav-item i{background:#e0aa24}

@@ -1,0 +1,24 @@
+{
+  "name": "arabyaty-fleet-management",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm --workspace @arabyaty/api run dev",
+    "dev:web": "npm --workspace @arabyaty/web run dev",
+    "build": "npm run build --workspace @arabyaty/api && npm run build --workspace @arabyaty/web",
+    "test": "npm --workspace @arabyaty/api test",
+    "db:migrate": "npm --workspace @arabyaty/api run db:migrate",
+    "db:seed": "npm --workspace @arabyaty/api run db:seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.25.12": true
+  }
+}
